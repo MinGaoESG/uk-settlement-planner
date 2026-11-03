@@ -1,10 +1,11 @@
 import { readFile, mkdir, writeFile } from "node:fs/promises";
+import { renderPolicyNotices } from "../public/immigration-policy.js";
 const root = new URL("../", import.meta.url),
   read = (p) => readFile(new URL(p, root), "utf8");
 const strip = (s) =>
   s
     .replace(/^import [\s\S]*?from ['"][^'"]+['"];?\r?\n/gm, "")
-    .replaceAll("export ", "");
+    .replace(/^export\s+/gm, "");
 const parts = await Promise.all(
   [
     "src/domain.js",
@@ -25,8 +26,8 @@ app = app.replace(
   /sessionStorage\.getItem\(['"]sp-session['"]\)\s*\|\|\s*['"]['"]/g,
   "''",
 );
-const script = parts.slice(0, 3).map(strip).join("\n") + "\n" + app;
-let html = await read("public/index.html");
+const script = strip(await read("public/immigration-policy.js")) + "\n" + parts.slice(0, 3).map(strip).join("\n") + "\n" + app;
+let html = renderPolicyNotices(await read("public/index.html"));
 html = html
   .replace(
     /<link\s+rel="stylesheet"\s+href="\/style.css"\s*\/?\s*>/,

@@ -18,6 +18,11 @@ test("offline build is self-contained and its combined script compiles", async (
   new Script(source);
   assert.doesNotMatch(source, /^(import|export) /m);
   assert.ok(html.includes("Export JSON backup"));
+  assert.match(html, /Announced policy — implementation rules awaited/);
+  assert.match(html, /Current Long Residence absence indicators only/);
+  assert.match(html, /26 March 2027/);
+  assert.doesNotMatch(html, /<!-- immigration-policy:(?:summary|workspace|full) -->/);
+  assert.ok(html.includes("The app does not assess English evidence or exemptions."));
   assert.ok(html.includes("Supabase") === false);
 });
 
@@ -41,6 +46,10 @@ test("recovery controls exist in the page and the standalone preview compiles", 
     new URL("../dist/Settlement-Planner-UK-Preview.html", import.meta.url),
     "utf8",
   );
+  assert.match(preview, /Announced policy — implementation rules awaited/);
+  assert.match(preview, /Current Long Residence absence indicators only/);
+  assert.doesNotMatch(preview, /<!-- immigration-policy:(?:summary|workspace|full) -->/);
+  assert.ok(preview.includes("or export a JSON backup"), "Bundling must preserve ordinary export wording");
   const source = preview.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
   new Script("(async()=>{" + source + "})()");
 });

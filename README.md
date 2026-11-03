@@ -51,7 +51,9 @@ This is an evidence organiser, not a Home Office service or an immigration eligi
 
 Long-residence totals are limited to the selected review period. A trip that crosses a boundary is flagged for review; its full length is retained for the pre-change single-trip indicator. No exception days are automatically removed. The software does not establish lawful residence, calculate section 3C leave, decide which permission periods count, confirm English-language requirements, assess suitability, optimise an application date or certify that a chosen ten-year period qualifies.
 
-Sources were checked on **19 October 2026**. There is no automatic rule-update service. See [sources and coverage](docs/COVERAGE.md).
+**Immigration update checked 3 November 2026:** the 2 November Earned Settlement response announces the replacement of Long Residence, including a change to how Student/Graduate time is treated. Detailed implementation rules are awaited. The published Long Residence rules still provide the current route; the app does not promise its availability for a future application or calculate Earned Settlement eligibility. See the [source review and change record](docs/IMMIGRATION-UPDATE-2026-11-03.md).
+
+Long Residence and Student/Graduate entry checks are dated **3 November 2026**; other catalogue entries retain **19 October 2026**. This is not a full revalidation of all routes. There is no automatic rule-update service. See [sources and coverage](docs/COVERAGE.md).
 
 ## Connect accounts and payments
 

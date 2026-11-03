@@ -36,6 +36,17 @@ a {
   color: var(--green);
   text-underline-offset: 4px;
 }
+.policy-update {
+  border-left: 4px solid #896000;
+  background: #fff7e6;
+  padding: 18px 22px;
+  margin: 22px 0;
+  overflow-wrap: anywhere;
+}
+.policy-update > :first-child { margin-top: 0; }
+.policy-update > :last-child { margin-bottom: 0; }
+.policy-details dt { font-weight: 700; margin-top: 16px; }
+.policy-details dd { margin: 4px 0 16px; }
 .brand {
   display: flex;
   gap: 10px;

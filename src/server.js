@@ -1,5 +1,6 @@
 import http from "node:http";
 import { readFile } from "node:fs/promises";
+import { renderPolicyNotices } from "../public/immigration-policy.js";
 import { fileURLToPath } from "node:url";
 import { catalogue, sources } from "./catalogue.js";
 import { validateWorkspace, emptyWorkspace } from "./domain.js";
@@ -553,15 +554,17 @@ export function createApp(env = process.env, request = fetch) {
         "/domain.js": "../src/domain.js",
         "/catalogue.js": "../src/catalogue.js",
         "/planner.js": "planner.js",
+        "/immigration-policy.js": "immigration-policy.js",
       };
       if (!assets[path]) fail(404, "Page not found.");
       const ext = assets[path].split(".").at(-1),
         type = { html: "text/html", js: "text/javascript", css: "text/css" }[
           ext
         ];
+      const content = await readFile(new URL("../public/" + assets[path], import.meta.url), "utf8");
       return send(
         200,
-        await readFile(new URL("../public/" + assets[path], import.meta.url)),
+        ext === "html" ? renderPolicyNotices(content) : content,
         type + "; charset=utf-8",
       );
     } catch (e) {

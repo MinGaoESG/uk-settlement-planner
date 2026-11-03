@@ -1,6 +1,12 @@
 # Sources and coverage
 
-Review date: **19 October 2026**. This is a source-linked catalogue, not a legal certification or a promise of automatic updates.
+Original catalogue review: **19 October 2026**. Targeted policy, Long Residence and Student/Graduate update: **3 November 2026**. Other entries retain their earlier dates. This is a source-linked catalogue, not a legal certification or a promise of automatic updates.
+
+## 2 November 2026 policy announcement
+
+The Earned Settlement response announces closure of the separate Long Residence route under the replacement framework and exclusion of temporary-route time including Student and Graduate permission. The current published Long Residence rules still operate; this review did not establish an implementing closure date or general grandfathering protection. The app retains current-rule absence indicators and explicitly separates them from the announced framework. It does not calculate new contribution thresholds, transition eligibility or a future settlement date.
+
+LR 13.1 already specifies B2 speaking/listening for applications on or after **26 March 2027**, unless exempt. The guide distinguishes this existing dated rule from the announced route replacement. See the [source review and change record](IMMIGRATION-UPDATE-2026-11-03.md) for precise scope, sources and unresolved implementation points.
 
 The catalogue is based on the official [settlement overview](https://www.gov.uk/indefinite-leave-to-remain) and [Immigration Rules index](https://www.gov.uk/guidance/immigration-rules). Each entry in `src/catalogue.js` retains its own official link and review date. Catalogue entries include grouped routes, legacy provisions, an alternative scheme and signposts; the entry count is not a count of distinct legal routes.
 

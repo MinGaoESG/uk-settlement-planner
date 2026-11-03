@@ -1,5 +1,7 @@
 # Operator launch guide
 
+**3 November 2026 immigration update:** recheck the [Earned Settlement source record](IMMIGRATION-UPDATE-2026-11-03.md) for new implementing rules, dates or transitional provisions before any later release. Only the specified content has been rechecked; other catalogue entries retain earlier review dates. Do not enable new rules in calculations from a headline or promise that a future anniversary will qualify.
+
 This is a deployable starter, not an activated paid service. The repository contains no real keys, operator contact details or customer records.
 
 ## 1. Establish the public service

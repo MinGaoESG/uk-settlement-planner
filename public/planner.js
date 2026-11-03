@@ -5,6 +5,7 @@ import {
   validateWorkspace,
 } from "/domain.js";
 import { catalogue } from "/catalogue.js";
+import { immigrationPolicy, routePolicyNote } from "./immigration-policy.js";
 export const $ = (id) => document.getElementById(id);
 export function el(tag, text, cls) {
   const n = document.createElement(tag);
@@ -92,6 +93,7 @@ export function mountPlanner(initial, onChange = () => {}) {
       );
       return;
     }
+    panel.append(el("p", immigrationPolicy.calculationScope, "notice"));
     const a = analyse(state.trips, state.period || {});
     if (a.error) {
       panel.append(el("p", a.error, "notice"));
@@ -178,9 +180,9 @@ export function mountPlanner(initial, onChange = () => {}) {
     const route = catalogue.find((r) => r.id === state.route);
     $("routeNote").textContent =
       (route?.note || "Unknown route: select a catalogue entry.") +
-      " Official source reviewed " +
+      " Entry source check: " +
       (route?.reviewed || "not recorded") +
-      ".";
+      ". Policy review: " + immigrationPolicy.reviewLabel + ". " + routePolicyNote(state.route);
     periodFields();
     const editor = $("editor");
     editor.replaceChildren();

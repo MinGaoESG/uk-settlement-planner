@@ -1,13 +1,14 @@
-// Catalogue coverage is not an automated eligibility assessment. Reviewed 19 October 2026.
+// Catalogue coverage is not an eligibility assessment. Entry dates are scoped reviews.
+// The 2 November policy announcement is tracked separately in immigration-policy.js.
 const base = "https://www.gov.uk/";
 const rows = [
   [
     "long-residence",
-    "10-year long residence",
+    "10-year long residence (current rules)",
     "Residence",
     "long-residence",
     "indefinite-leave-to-remain-long-residence",
-    "Permission history, travel dates, excluded periods and current-route requirement.",
+    "Current Long Residence rules: qualifying lawful residence, excluded periods, current-route and continuous-residence requirements. Announced closure under Earned Settlement needs separate implementation checks.",
   ],
   [
     "skilled-worker",
@@ -255,7 +256,7 @@ const rows = [
     "Signpost",
     "evidence",
     "indefinite-leave-to-remain",
-    "These permissions are not themselves direct ILR routes; investigate another route or long residence.",
+    "No direct settlement route. Qualifying Student/Graduate time can count under current Long Residence rules, subject to all requirements. The announced replacement would exclude it; check the policy update.",
   ],
   [
     "special",
@@ -274,7 +275,7 @@ export const catalogue = rows.map(
     coverage,
     url: base + path,
     note,
-    reviewed: "2026-10-19",
+    reviewed: ["long-residence", "student-graduate"].includes(id) ? "2026-11-03" : "2026-10-19",
   }),
 );
 export const sources = {
