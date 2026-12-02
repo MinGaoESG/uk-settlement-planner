@@ -2,24 +2,24 @@
 
 An open-source UK settlement evidence planner with a searchable route catalogue, travel records, permission history and review notes.
 
-**Status: pre-launch v0.1.** The code runs locally with fictional demo data. Paid operation requires your own Supabase, Stripe and hosting configuration. No real customer payments or external account integrations have been verified for this release.
+**Source demo and optional hosted configuration: pre-launch v0.1.** The code runs locally with fictional demo data. A separately operated hosted service requires your own Supabase, Stripe and hosting configuration. The packaged offline edition below is sold separately through Gumroad; it does not activate the hosted service.
 
 ## Get the packaged offline planner
 
-**My Settlement Record — Offline Evidence Organiser · planned £5 one-off download.**
+**[My Settlement Record — £5 one-off offline download](https://sustainabilitypro.gumroad.com/l/my-settlement-record)** · Early release; applicable taxes are calculated at checkout.
 
 Keep travel dates, permission history, evidence references and review notes together. The prepared package includes the standalone planner, quick-start guidance and MIT licence.
 
 **[Explore the offline download and its coverage](docs/offline-download/README.md)**
 
-Status: pre-launch customer preview. Purchase is not yet available; the Gumroad link will be added after release checks. The MIT source remains free to inspect, build and self-host. Only Long Residence has absence indicators; this is record-keeping software, not an ILR eligibility decision. No hosted subscription is included.
+The packaged offline edition is available on Gumroad with a 14-day money-back guarantee. Review its browser limitations before buying. The MIT source remains free to inspect, build and self-host. Only Long Residence has absence indicators; this is record-keeping software, not an ILR eligibility decision. No hosted subscription is included.
 
 ## Product and pricing
 
 | Offer | Price | Included |
 | --- | --- | --- |
 | Public catalogue and fictional demo | Free | Official route signposts and a demonstration workspace |
-| Packaged offline planner | £5 once | Standalone HTML file, browser-local records, JSON export/import |
+| Packaged offline planner | £5 once, plus applicable tax | Standalone HTML file, browser-local records, JSON export/import |
 | Operated hosted workspace | Separate service; launch price not confirmed here | Account-based saving; not included in the offline purchase |
 
 The source is MIT-licensed and can be inspected, modified, built and self-hosted free of charge. The prices are for the operated service and packaged delivery. Public source cannot guarantee payment for every copy or prevent redistribution. An offline purchase does not include a hosted subscription or guaranteed updates.

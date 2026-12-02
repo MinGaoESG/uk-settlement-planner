@@ -2,7 +2,7 @@
 
 **What am I paying for?**
 
-The planned £5 one-off package contains a ready-built offline HTML planner, quick-start instructions and its MIT licence. The source is available free. No hosted subscription or guaranteed updates are included.
+The [£5 one-off package on Gumroad](https://sustainabilitypro.gumroad.com/l/my-settlement-record) contains a ready-built offline HTML planner, quick-start instructions and its MIT licence. Applicable taxes are calculated at checkout. The source is available free. No hosted subscription or guaranteed updates are included.
 
 **Will it tell me whether I qualify for ILR?**
 
@@ -30,7 +30,7 @@ The package retains version 1 JSON validation. Existing backup-format checks pas
 
 **Which browsers are supported?**
 
-Desktop-browser acceptance is still pending. No browser/version is claimed as supported for sale until save, reopen, backup, restore, CSV and print checks have been recorded.
+Browser checks used Codex desktop's in-app browser over local HTTP. Direct local-file operation in Chrome, Edge, Safari and Firefox, mobile use and a full accessibility audit remain unverified. Start with fictional records and test saving and restoring a JSON backup in your browser. CSV and the readable report were exercised; native print/PDF output remains unverified.
 
 **Do I need a subscription or internet connection?**
 
@@ -42,4 +42,4 @@ Yes, subject to the included MIT licence and retention of its notice. GOV.UK con
 
 **What support and refund policy applies?**
 
-These must be published by the seller before purchase is enabled. The preview has no live checkout and promises no response time or unlimited support. Software support will not include individual immigration advice.
+Software/download help: sustainabilitypro2026@gmail.com. Use fictional details in support requests. The Gumroad listings include a 14-day money-back guarantee; statutory rights are unaffected. Personal consultancy, immigration advice, guaranteed response times and guaranteed future updates are not included.

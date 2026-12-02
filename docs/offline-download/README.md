@@ -8,7 +8,9 @@ An offline organiser for people keeping their own UK settlement records. Bring t
 
 An independent project by [Min Gao](https://github.com/MinGaoESG).
 
-**Planned packaged download: £5 once. Purchase is not yet available.** The checkout link will be added after the browser and delivery checks. The [MIT-licensed source remains available free](https://github.com/MinGaoESG/uk-settlement-planner).
+**[Buy My Settlement Record — £5 one-off on Gumroad](https://sustainabilitypro.gumroad.com/l/my-settlement-record)**
+
+Early release, with a 14-day money-back guarantee. Applicable taxes are calculated at checkout. The [MIT-licensed source remains available free](https://github.com/MinGaoESG/uk-settlement-planner).
 
 ## What the download includes
 
@@ -43,6 +45,10 @@ The £5 offer is for the prepared download and guidance, saving the build step. 
 
 ## Availability
 
-The customer package is a pre-launch preview. Browser acceptance, seller support/purchase terms and a real Gumroad checkout with tested file delivery are pending. No paid download is currently offered through this page.
+Version 0.1.1 is available as an early release.
+
+Browser checks used Codex desktop's in-app browser over local HTTP. Direct local-file operation in Chrome, Edge, Safari and Firefox, mobile use and a full accessibility audit remain unverified. Start with fictional records and test saving and restoring a JSON backup in your browser. Native print/PDF output remains unverified.
+
+Software/download help: sustainabilitypro2026@gmail.com. Use fictional details in support requests. The Gumroad listings include a 14-day money-back guarantee; statutory rights are unaffected. Personal consultancy, immigration advice, guaranteed response times and guaranteed future updates are not included.
 
 [Read the FAQ](FAQ.md) · [Completed and pending checks](VALIDATION.md) · [View the source](https://github.com/MinGaoESG/uk-settlement-planner)

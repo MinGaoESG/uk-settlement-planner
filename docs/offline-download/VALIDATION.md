@@ -1,41 +1,29 @@
-# Offline download — validation and release status
+# My Settlement Record 0.1.1 — validation and release status
 
-Prepared 2 December 2026. Status: **customer preview; purchase unavailable**.
+Updated 2 December 2026. Early release listed on Gumroad at £5 once, plus applicable checkout taxes. The MIT source remains free.
 
 ## Completed checks
 
-**25 automated checks passed:** 18 existing source tests and seven checks on the packaged customer HTML.
+- 27 automated checks passed: 18 source tests and nine tests of the packaged customer script.
+- Coverage includes absence arithmetic, leap dates, overlaps, transition/rolling-window logic, backup validation, HTML escaping, CSV formula protection, standalone build and blank customer records.
+- Two regression tests cover the import status: successful imports report the local save; failed local saves retain a visible warning and leave the imported records available for backup.
+- Actual browser checks with fictional data: blank start; 1–8 September 2026 trip gives six whole days; record save/reload; JSON download/import restores the original reference after editing; restoration persists after reload; CSV and readable report include the entered reference.
+- Final five-file ZIP opens and matches the local checksum manifest. MIT notice is retained separately and inside the HTML; original browser storage is not read automatically. Customer ZIP, cover, thumbnail, price, support/refund terms and receipt instructions were saved in Gumroad.
 
-| Area | Verified scope |
-| --- | --- |
-| Dates and records | Whole-day arithmetic, leap dates, overlaps, April 2024 transition logic, rolling windows and review-period boundaries |
-| Backups | Supported version 1 records, incomplete drafts, validation of malformed data and stripping undocumented fields |
-| Reports | Escaping of HTML, CSV formula neutralisation, no mutation of records during export |
-| Builds | Standalone source build and script syntax; existing preview and guidance build checks |
-| Customer packaging | Four-file allowlist; licence included separately and inside HTML; original storage key absent |
-| Customer start | Blank travel and permission records; no original browser records loaded automatically |
-| Customer behaviour | Save and simulated reopen, explicit JSON import, CSV/report output, rejection of malformed JSON and visible storage-unavailable warning |
+## Provenance and rules
 
-The customer behaviour checks execute the delivered script with a small simulated DOM. **They are not tests in an actual browser.** None of these checks establishes legal accuracy, eligibility or market demand.
+The offline package uses the existing local working copy based on f3a02bb6d8d086ea03da516cb450809dd72effdc, including unpublished improvements. It is not an exact build of the public commit. Original source files were preserved. Packaging adds guidance, the embedded MIT notice, a separate storage key and the import-status correction.
 
-## Provenance
+Catalogue review dates remain 3 November 2026 for the targeted Long Residence/Student/Graduate entries and 19 October 2026 for other entries. A targeted source check on 2 December revisited the Long Residence and Continuous Residence appendices and the Earned Settlement consultation response. It was not a revalidation of all 33 entries. The app does not determine eligibility or update its rules automatically.
 
-The customer preview was built from the existing local working copy based on commit `f3a02bb6d8d086ea03da516cb450809dd72effdc`, including unpublished local improvements. It is not an exact build of that public commit. No original application files were edited by this packaging task; copied source hashes and the original working-copy status were checked after building.
+## Browser scope
 
-Packaging changes add the preview notice, quick-start link, embedded MIT notice and a separate offline storage key. Rule calculations and catalogue review dates were preserved. No account configuration, environment file, customer backup or credentials are included in the download.
+Browser checks used Codex desktop's in-app browser over local HTTP. Direct local-file operation in Chrome, Edge, Safari and Firefox, mobile use and a full accessibility audit remain unverified. Start with fictional records and test saving and restoring a JSON backup in your browser.
 
-## Pending before purchase is enabled
+Native print/PDF output remains unverified. The post-fix build loaded with the earlier fictional data and no reported console errors; the post-fix browser import confirmation could not be completed reliably, so the message correction is supported by automated regression tests. Tests do not establish legal accuracy, eligibility or market demand.
 
-| Check | Owner | Required evidence |
-| --- | --- | --- |
-| Desktop-browser acceptance | Release maintainer | Browser/version; blank start, save/reopen, restore, CSV and report/print results using fictional data |
-| Source review | Release maintainer, with qualified review where needed | Review current official sources and record each change; do not infer a full review from the packaging date |
-| Purchase and support information | Seller | Published contact, support scope and purchase/refund terms |
-| Gumroad delivery | Seller | Test purchase, receipt and exact delivered ZIP opened successfully |
-| Paid-release publication | Min Gao | Verified checkout link after the remaining release checks; the pre-launch showcase was authorised on 2 December 2026 |
+## Checkout and delivery
 
-The in-app policy and targeted Long Residence/Student/Graduate reviews remain dated 3 November 2026; other catalogue entries retain 19 October 2026. There is no automatic rule-update service.
+A combined Gumroad seller test purchase succeeded for both products on 2 December 2026. The confirmation explicitly states that no payment was charged. Both buyer content pages show the expected ZIP filenames and sizes. Automated browser downloading timed out, so exact comparison of the buyer-downloaded ZIP files remains unverified. Test transactions are not customer sales or revenue.
 
-## Release record
-
-At the original packaging checkpoint, no checkout had been created, no real payment had been taken, and no GitHub commit or push had been made. Min Gao subsequently authorised publication of the pre-launch showcase on 2 December 2026. Purchases remain unavailable; enabling purchases is a separate release decision. This documentation update contains no hosted access or payment-configuration changes.
+Software/download help: sustainabilitypro2026@gmail.com. Use fictional details in support requests. The Gumroad listings include a 14-day money-back guarantee; statutory rights are unaffected. Personal consultancy, immigration advice, guaranteed response times and guaranteed future updates are not included.
