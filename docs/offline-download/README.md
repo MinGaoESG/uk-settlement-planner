@@ -6,9 +6,9 @@
 
 An offline organiser for people keeping their own UK settlement records. Bring travel dates, permission history, evidence references and review notes into one browser workspace.
 
-An independent project by [Min Gao](https://github.com/MarinaESG).
+An independent project by [Min Gao](https://github.com/MinGaoESG).
 
-**Planned packaged download: £5 once. Purchase is not yet available.** The checkout link will be added after the browser and delivery checks. The [MIT-licensed source remains available free](https://github.com/MarinaESG/uk-settlement-planner).
+**Planned packaged download: £5 once. Purchase is not yet available.** The checkout link will be added after the browser and delivery checks. The [MIT-licensed source remains available free](https://github.com/MinGaoESG/uk-settlement-planner).
 
 ## What the download includes
 
@@ -45,4 +45,4 @@ The £5 offer is for the prepared download and guidance, saving the build step. 
 
 The customer package is a pre-launch preview. Browser acceptance, seller support/purchase terms and a real Gumroad checkout with tested file delivery are pending. No paid download is currently offered through this page.
 
-[Read the FAQ](FAQ.md) · [Completed and pending checks](VALIDATION.md) · [View the source](https://github.com/MarinaESG/uk-settlement-planner)
+[Read the FAQ](FAQ.md) · [Completed and pending checks](VALIDATION.md) · [View the source](https://github.com/MinGaoESG/uk-settlement-planner)
